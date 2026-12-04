@@ -17,5 +17,4 @@ Canonical: https://staging.ironfang.com/.well-known/security.txt
 Canonical: https://hooks.rig.ironfang.com/.well-known/security.txt
 Canonical: https://mock.rig.ironfang.com/.well-known/security.txt
 Canonical: https://connect.rig.ironfang.com/.well-known/security.txt
-Canonical: https://smtp.rig.ironfang.com/.well-known/security.txt
 Policy: https://ironfang.com/legal/security
